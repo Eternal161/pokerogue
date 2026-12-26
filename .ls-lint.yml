@@ -24,6 +24,8 @@ ls:
       .ts: snake_case
       <<: *cfg
    test: *src
+   functions/images:
+    .ts: kebab-case | regex:\[\[path\]\]
 ignore:
    - .pnpm-store
    - node_modules
